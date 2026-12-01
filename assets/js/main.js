@@ -494,9 +494,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 loader.remove();
 
-            }, 800);
+            }, 600);
 
-        }, 2200);
+        }, 1000);
 
     });
 
